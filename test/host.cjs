@@ -2,8 +2,9 @@ const vscode = require('vscode');
 const assert = require('node:assert/strict');
 const fs = require('node:fs/promises');
 const path = require('node:path');
+const manifest = require('../package.json');
 exports.run = async function () {
-  const extension = vscode.extensions.getExtension('Lopleec.minecraft-workbench');
+  const extension = vscode.extensions.getExtension(`${manifest.publisher}.${manifest.name}`);
   assert.ok(extension, 'Extension is installed in the development host');
   const api = await extension.activate();
   assert.ok(api?.store, 'Extension activates successfully');

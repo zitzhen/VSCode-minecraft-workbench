@@ -20,7 +20,12 @@ import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 
 const production = !process.argv.includes('--watch');
-const output = { minify: production, sourcemap: !production, sourcesContent: false };
+const output: esbuild.BuildOptions = {
+  minify: production,
+  sourcemap: !production,
+  sourcesContent: false,
+  charset: 'utf8',
+};
 
 // XMCL 6.3.6 references an unpublished utils entry; unzip 2.2.0 points main at an omitted source file.
 // @xmcl/unzip is resolved through Node so that it is found both when it is installed in this folder
