@@ -3,8 +3,10 @@ const vscode = require('vscode');
 const fs = require('node:fs/promises');
 const path = require('node:path');
 
+const manifest = require('../package.json');
+
 exports.run = async () => {
-  const extension = vscode.extensions.getExtension('Lopleec.minecraft-workbench');
+  const extension = vscode.extensions.getExtension(`${manifest.publisher}.${manifest.name}`);
   const api = await extension.activate();
   assert.ok(api?.store, 'Extension activates on the minimum supported VS Code');
   const hasNativeMcp =
