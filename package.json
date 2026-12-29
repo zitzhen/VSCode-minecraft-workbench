@@ -38,8 +38,8 @@
     "onStartupFinished"
   ],
   "scripts": {
-    "compile": "tsc --noEmit && node .esbuild.mts",
-    "watch": "node .esbuild.mts --watch",
+    "compile": "tsc --noEmit && node --import tsx .esbuild.mts",
+    "watch": "node --import tsx .esbuild.mts --watch",
     "typecheck": "tsc --noEmit",
     "test": "node --require ./test/preload.cjs --import tsx --test test/*.test.ts",
     "package": "npm run legal && vsce package --no-dependencies --githubBranch main",
