@@ -40,7 +40,7 @@
   "setting.gameDirectory": "存放共用版本、執行階段程式庫和資源的 Minecraft 目錄。留空使用系統標準 Minecraft 目錄，並於需要時建立。",
   "setting.projectDirectory": "新模組專案的上層目錄。留空時選擇目錄。",
   "setting.javaPath": "預設 Java 執行檔。留空時自動選擇所需的 Java 版本。",
-  "setting.microsoftClientId": "已獲 Minecraft Services 存取許可，且啟用裝置代碼登入的 Microsoft 公用用戶端應用程式 Client ID。不使用用戶端密鑰。",
+  "setting.microsoftClientId": "已獲 Minecraft Services 存取許可，且啟用裝置代碼登入的 Microsoft 公用用戶端應用程式 Client ID。不使用用戶端密鑰。BlockIDE 已內建預設 Client ID，可按需替換為自己的應用程式 ID。",
   "setting.minMemory": "預設 JVM 最小記憶體（MB）。0 表示根據系統記憶體自動建議，可在實例設定中覆寫。",
   "setting.maxMemory": "預設 JVM 最大記憶體（MB）。0 表示根據系統記憶體自動建議，可在實例設定中覆寫。",
   "setting.gc": "記憶體回收器，預設由所選的 JVM 決定。",

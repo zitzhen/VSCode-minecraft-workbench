@@ -128,9 +128,9 @@ Modrinth / CurseForge 整合包保留可管理檔案的下載或本機來源記�
 
 ### 帳戶與 Microsoft 登入
 
-**擴充套件不內置 Microsoft Client ID**；留空時使用離線帳戶。離線身份無法透過要求 Microsoft / Minecraft 驗證的伺服器驗證。
+**本分支內建預設的 Microsoft Client ID。** 可直接使用，也可在 **工具 → 帳戶** 或 `minecraftWorkbench.microsoftClientId` 中替換為自己的公用用戶端應用程式 ID；清空後僅能使用離線帳戶。離線身份無法透過要求 Microsoft / Minecraft 驗證的伺服器驗證。
 
-正版登入需在 **工具 → 帳戶** 或 `minecraftWorkbench.microsoftClientId` 中填寫自己的公用用戶端應用 ID。應用必須支援設備程式碼流程、個人 Microsoft 帳戶、Xbox 登入並獲得 Minecraft Services 存取授權；僅建立應用 ID 不保證獲得 Minecraft Services 授權。不需要也不會收集用戶端金鑰。
+自訂應用程式 ID 必須支援裝置程式碼流程、個人 Microsoft 帳戶、Xbox 登入並獲得 Minecraft Services 存取授權；僅建立應用程式 ID 不保證獲得 Minecraft Services 授權。不需要也不會收集用戶端金鑰。
 
 點選 **使用 Microsoft 登入** 會儲存新填寫的 Client ID，並開啟 Microsoft 裝置登入頁面。帳戶頁顯示驗證碼與目前步驟，提供複製、重新開啟授權頁面、取消和重試入口。驗證碼只暫存於記憶體，不寫入啟動器日誌或 MCP 狀態。重新整理權杖和 Minecraft 存取權杖存於 **VS Code SecretStorage**，到期前及啟動前自動重新整理；重新整理失敗需重新登入。移除帳戶會刪除儲存的驗證資訊，帳戶名和 UUID 作為本機中繼資料儲存。擴充套件不收集遙測。
 

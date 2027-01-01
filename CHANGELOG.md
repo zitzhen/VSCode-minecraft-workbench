@@ -1,5 +1,53 @@
 # Changelog
 
+## 1.0.2 — 2027-01-01
+
+### Changed
+
+- Point repository, release, update check, legal notice and documentation links to `zitzhen/BlcokIDE-minecraft-workbench`.
+- Update MCP provider and server identifiers to `com.zitstudio.minecraftWorkbench` and `com.zitstudio.minecraft-workbench`.
+- Update copyright notices in Agreements & About (`TERMS.md`) and Traditional Chinese documentation for this fork.
+
+### 变更
+
+- 将仓库、发布、更新检查、协议声明及文档链接统一指向 `zitzhen/BlcokIDE-minecraft-workbench`。
+- 将 MCP Provider 与 Server 标识更新为 `com.zitstudio.minecraftWorkbench` 和 `com.zitstudio.minecraft-workbench`。
+- 同步更新“协议与关于”（`TERMS.md`）版权声明及繁体中文文档中的本分支说明。
+
+## 1.0.1 — 2026-12-29
+
+### Added
+
+- Sync upstream changes through 0.5.3, including Traditional Chinese localization, SJMCL import, PCL Forge/NeoForge compatibility, Linux window environment handling and grouped batch instance management.
+
+### Fixed
+
+- Load `.esbuild.mts` via `tsx` for Node.js 22.0 compatibility and read the extension ID from `package.json` in host tests.
+- Resolve `@xmcl/unzip` from its installed location and use the `zitstudio` publisher identifier.
+
+### 新增
+
+- 同步上游至 0.5.3，包含繁体中文本地化、SJMCL 导入、PCL Forge／NeoForge 兼容、Linux 窗口环境处理与实例分组批量管理。
+
+### 修复
+
+- 通过 `tsx` 加载 `.esbuild.mts` 以兼容 Node.js 22.0，并在宿主测试中从 `package.json` 读取扩展 ID。
+- 修正 `@xmcl/unzip` 路径解析并使用 `zitstudio` 作为 Publisher 标识。
+
+## 1.0.0 — 2026-11-08
+
+### Added
+
+- Bundle a default Microsoft public-client Client ID for sign-in out of the box (can be replaced or cleared in settings).
+- Add BlockIDE built-in extension build integration (`.esbuild.mts`) and tag-driven GitHub release workflow.
+- Switch publisher to `zitstudio` and include ZIT Studio copyright notices alongside upstream attribution.
+
+### 新增
+
+- 内置默认 Microsoft 公共客户端 Client ID，开箱即可发起正版登录（可在设置中替换或清空）。
+- 增加 BlockIDE 内置扩展构建脚本（`.esbuild.mts`）与基于 Tag 的 GitHub Release 工作流。
+- 将 Publisher 调整为 `zitstudio`，并在上游版权声明基础上补充 ZIT Studio 版权信息。
+
 ## 0.5.3 — 2026-11-25
 
 ### Added
