@@ -145,9 +145,9 @@ export function renderAgreements(root: HTMLElement, ctx: AgreementContext) {
       'p',
       { class: 'muted' },
       L(
-        `Notice version: ${ctx.status.version}. Confirmation is saved locally in your VS Code profile.`,
-        `提示版本：${ctx.status.version}。确认记录仅保存在本地 VS Code 配置中。`,
-        `提示版本：${ctx.status.version}。確認記錄僅儲存在本機 VS Code 設定中。`,
+        `Notice version: ${ctx.status.version}. Confirmation is saved locally in your BlockIDE profile.`,
+        `提示版本：${ctx.status.version}。确认记录仅保存在本地 BlockIDE 配置中。`,
+        `提示版本：${ctx.status.version}。確認記錄僅儲存在本機 BlockIDE 設定中。`,
       ),
     ),
     error,
