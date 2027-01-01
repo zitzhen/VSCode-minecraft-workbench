@@ -16,7 +16,7 @@ import {
 import { Network } from '../src/network';
 import { writeJson } from '../src/files';
 const vscode = require('vscode') as typeof VSCode;
-const repo = 'https://github.com/lopleec/VSCode-minecraft-workbench';
+const repo = 'https://github.com/zitzhen/BlcokIDE-minecraft-workbench';
 const nextVersion = inc(extensionVersion, 'patch')!;
 const release = (version = nextVersion) => ({
   tag_name: 'v' + version,

@@ -3271,18 +3271,18 @@
     ],
     "mcpServerDefinitionProviders": [
       {
-        "id": "com.lopleec.minecraftWorkbench",
+        "id": "com.zitstudio.minecraftWorkbench",
         "label": "Minecraft Workbench"
       }
     ]
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/lopleec/VSCode-minecraft-workbench.git"
+    "url": "https://github.com/zitzhen/BlcokIDE-minecraft-workbench.git"
   },
-  "homepage": "https://github.com/lopleec/VSCode-minecraft-workbench#readme",
+  "homepage": "https://github.com/zitzhen/BlcokIDE-minecraft-workbench#readme",
   "bugs": {
-    "url": "https://github.com/lopleec/VSCode-minecraft-workbench/issues"
+    "url": "https://github.com/zitzhen/BlcokIDE-minecraft-workbench/issues"
   },
   "icon": "media/icon.png",
   "allowScripts": {

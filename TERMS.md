@@ -8,7 +8,7 @@ Not an official Minecraft product. Not approved by or associated with Mojang or 
 
 ### Copyright and license
 
-Copyright © 2026 Lopleec. The extension is licensed under MIT. You may use, modify and redistribute it under that license, including retaining its required copyright and license notices. These notices add no restrictions to MIT.
+Copyright © 2026 Lopleec and ZIT Studio. The extension is licensed under MIT. You may use, modify and redistribute it under that license, including retaining its required copyright and license notices. These notices add no restrictions to MIT.
 
 ### Project and distribution
 
@@ -44,7 +44,7 @@ Hosting or using a Minecraft server is subject to the Minecraft EULA and applica
 
 Minecraft use is governed by the official EULA linked below. The links provide the current official text; this notice does not replace it. The recorded version identifies this extension notice, not a Mojang EULA revision.
 
-[Minecraft EULA](https://www.minecraft.net/en-us/eula) · [Microsoft Services Agreement](https://www.microsoft.com/servicesagreement) · [Minecraft Usage Guidelines](https://www.minecraft.net/en-us/usage-guidelines) · [GitHub](https://github.com/lopleec/VSCode-minecraft-workbench) · [MIT License](https://github.com/lopleec/VSCode-minecraft-workbench/blob/main/LICENSE) · [Modpack permissions](https://support.modrinth.com/en/articles/8797527-obtaining-modpack-permissions) · [Modrinth terms](https://modrinth.com/legal/terms) · [Third-party services / 第三方服务](https://github.com/lopleec/VSCode-minecraft-workbench/blob/main/THIRD_PARTY_NOTICES.md)
+[Minecraft EULA](https://www.minecraft.net/en-us/eula) · [Microsoft Services Agreement](https://www.microsoft.com/servicesagreement) · [Minecraft Usage Guidelines](https://www.minecraft.net/en-us/usage-guidelines) · [GitHub](https://github.com/zitzhen/BlcokIDE-minecraft-workbench) · [MIT License](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/blob/main/LICENSE) · [Modpack permissions](https://support.modrinth.com/en/articles/8797527-obtaining-modpack-permissions) · [Modrinth terms](https://modrinth.com/legal/terms) · [Third-party services / 第三方服务](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/blob/main/THIRD_PARTY_NOTICES.md)
 
 ## 简体中文
 
@@ -54,7 +54,7 @@ Minecraft use is governed by the official EULA linked below. The links provide t
 
 ### 版权与许可
 
-Copyright © 2026 Lopleec。插件采用 MIT 许可，允许依照该许可使用、修改和再分发，并保留所要求的版权与许可声明。本文不为 MIT 增加额外限制。
+Copyright © 2026 Lopleec 与 ZIT Studio。插件采用 MIT 许可，允许依照该许可使用、修改和再分发，并保留所要求的版权与许可声明。本文不为 MIT 增加额外限制。
 
 ### 项目与分发
 
@@ -90,7 +90,7 @@ Minecraft、相关商标和游戏资源归各自权利人所有。插件不授�
 
 Minecraft 的使用以链接中的官方 EULA 全文为准，本文不替代官方条款。记录的版本号代表本插件提示版本，并非 Mojang EULA 的修订版本。
 
-[Minecraft EULA](https://www.minecraft.net/en-us/eula) · [Microsoft Services Agreement](https://www.microsoft.com/servicesagreement) · [Minecraft Usage Guidelines](https://www.minecraft.net/en-us/usage-guidelines) · [GitHub](https://github.com/lopleec/VSCode-minecraft-workbench) · [MIT License](https://github.com/lopleec/VSCode-minecraft-workbench/blob/main/LICENSE) · [Modpack permissions](https://support.modrinth.com/en/articles/8797527-obtaining-modpack-permissions) · [Modrinth terms](https://modrinth.com/legal/terms) · [Third-party services / 第三方服务](https://github.com/lopleec/VSCode-minecraft-workbench/blob/main/THIRD_PARTY_NOTICES.md)
+[Minecraft EULA](https://www.minecraft.net/en-us/eula) · [Microsoft Services Agreement](https://www.microsoft.com/servicesagreement) · [Minecraft Usage Guidelines](https://www.minecraft.net/en-us/usage-guidelines) · [GitHub](https://github.com/zitzhen/BlcokIDE-minecraft-workbench) · [MIT License](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/blob/main/LICENSE) · [Modpack permissions](https://support.modrinth.com/en/articles/8797527-obtaining-modpack-permissions) · [Modrinth terms](https://modrinth.com/legal/terms) · [Third-party services / 第三方服务](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/blob/main/THIRD_PARTY_NOTICES.md)
 
 ## 繁體中文
 
@@ -100,7 +100,7 @@ Minecraft 的使用以链接中的官方 EULA 全文为准，本文不替代官�
 
 ### 版權與授權
 
-Copyright © 2026 Lopleec。擴充套件採用 MIT 授權，允許依照該授權使用、修改和重新散布，並保留所要求的版權與授權聲明。本文不為 MIT 增加額外限制。
+Copyright © 2026 Lopleec 與 ZIT Studio。擴充套件採用 MIT 授權，允許依照該授權使用、修改和重新散布，並保留所要求的版權與授權聲明。本文不為 MIT 增加額外限制。
 
 ### 專案與散布
 
@@ -136,4 +136,4 @@ Minecraft、相關商標和遊戲資源歸各自權利人所有。擴充套件�
 
 Minecraft 的使用以連結中的官方 EULA 全文為準，本文不取代官方條款。記錄的版本號碼代表本擴充套件提示版本，並非 Mojang EULA 的修訂版本。
 
-[Minecraft EULA](https://www.minecraft.net/en-us/eula) · [Microsoft Services Agreement](https://www.microsoft.com/servicesagreement) · [Minecraft Usage Guidelines](https://www.minecraft.net/en-us/usage-guidelines) · [GitHub](https://github.com/lopleec/VSCode-minecraft-workbench) · [MIT License](https://github.com/lopleec/VSCode-minecraft-workbench/blob/main/LICENSE) · [Modpack permissions](https://support.modrinth.com/en/articles/8797527-obtaining-modpack-permissions) · [Modrinth terms](https://modrinth.com/legal/terms) · [Third-party services / 第三方服務](https://github.com/lopleec/VSCode-minecraft-workbench/blob/main/THIRD_PARTY_NOTICES.md)
+[Minecraft EULA](https://www.minecraft.net/en-us/eula) · [Microsoft Services Agreement](https://www.microsoft.com/servicesagreement) · [Minecraft Usage Guidelines](https://www.minecraft.net/en-us/usage-guidelines) · [GitHub](https://github.com/zitzhen/BlcokIDE-minecraft-workbench) · [MIT License](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/blob/main/LICENSE) · [Modpack permissions](https://support.modrinth.com/en/articles/8797527-obtaining-modpack-permissions) · [Modrinth terms](https://modrinth.com/legal/terms) · [Third-party services / 第三方服務](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/blob/main/THIRD_PARTY_NOTICES.md)

@@ -37,7 +37,7 @@ const images = [...readme.matchAll(/!\[[^\]]*\]\(([^)]+)\)/g)];
 assert.ok(images.length > 0, 'README screenshots are missing');
 assert.ok(
   images.every(([, url]) =>
-    url.startsWith('https://github.com/lopleec/VSCode-minecraft-workbench/raw/'),
+    url.startsWith('https://github.com/zitzhen/BlcokIDE-minecraft-workbench/raw/'),
   ),
   'README screenshots must resolve outside the VSIX',
 );

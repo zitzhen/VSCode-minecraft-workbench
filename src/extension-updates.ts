@@ -10,8 +10,9 @@ import { waitFor } from './abort';
 import { config, t } from './config';
 import { extensionId, extensionVersion } from './build-info';
 
-const repository = 'https://github.com/lopleec/VSCode-minecraft-workbench';
-const latestApi = 'https://api.github.com/repos/lopleec/VSCode-minecraft-workbench/releases/latest';
+const repository = 'https://github.com/zitzhen/BlcokIDE-minecraft-workbench';
+const latestApi =
+  'https://api.github.com/repos/zitzhen/BlcokIDE-minecraft-workbench/releases/latest';
 export type InstallSource = 'gallery' | 'vsix' | 'development' | 'unknown';
 type Context = Pick<
   vscode.ExtensionContext,

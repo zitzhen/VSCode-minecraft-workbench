@@ -1,6 +1,8 @@
 # Minecraft Workbench
 
-[下載](https://github.com/lopleec/VSCode-minecraft-workbench/releases/latest) · [English](README.md) · [简体中文](README.zh-CN.md)
+[下載](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/releases/latest) · [English](README.md) · [简体中文](README.zh-CN.md)
+
+> **本分支說明：** 本儲存庫由 ZIT Studio 維護，作為 [BlockIDE](https://github.com/zitzhen/BlockIDE) 使用的分支，派生自 [Lopleec/VSCode-minecraft-workbench](https://github.com/lopleec/VSCode-minecraft-workbench)。啟動器功能來自上游，差異見[本分支的變更](#本分支的變更)。
 
 ## 繁體中文
 
@@ -8,29 +10,39 @@
 
 在 VS Code 中啟動 Minecraft Java 版、管理實例並開發模組。使用原生側邊欄、命令、設定、工作和輸出視窗；編輯器頁面適配深色、淺色與高對比主題。預設跟隨 VS Code 語言，也可單獨手動選擇英文、簡體中文或繁體中文。
 
+### 本分支的變更
+
+本分支保留上游功能，並增加 BlockIDE 整合：
+
+- 內建預設 Microsoft Client ID，可直接用於正版登入；也可在 **工具 → 帳戶** 或 `minecraftWorkbench.microsoftClientId` 中替換，清空後需填寫應用程式 ID 才能使用正版登入。
+- 建置指令碼改為 `.esbuild.mts`，用於 [BlockIDE](https://github.com/zitzhen/BlockIDE) 內建擴充套件建置。
+- 授權與相依性聲明在上游 Lopleec 版權基礎上補充 ZIT Studio。
+
+其餘功能與上游一致。
+
 ### 安裝與開始使用
 
 需要桌面版 **VS Code 1.96+**，僅支援 **Minecraft Java 版**。遊戲所需 Java 可在擴充套件中偵測、手動新增或下載；開發模組需要 JDK。首次下載需要網路，完整安裝後可使用離線帳戶啟動，無需重新獲取版本清單。
 
-1. 開啟 [最新 Release](https://github.com/lopleec/VSCode-minecraft-workbench/releases/latest)。
+1. 開啟 [最新 Release](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/releases/latest)。
 2. 在 **Assets** 中下載 `minecraft-workbench-<版本號碼>.vsix`。
 3. 在 VS Code 中執行 **擴充套件：從 VSIX 安裝…**，選擇下載的檔案。
 4. 按提示重新載入 VS Code，然後開啟活動欄中的 **Minecraft**。
 
-下載和啟動處理程序需要受信任的工作區。開發建置可從成功的 [CI 執行](https://github.com/lopleec/VSCode-minecraft-workbench/actions/workflows/ci.yml) 中下載 **Artifacts → minecraft-workbench-vsix**，解壓後安裝其中的 VSIX。
+下載和啟動處理程序需要受信任的工作區。開發建置可從成功的 [CI 執行](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/actions/workflows/ci.yml) 中下載 **Artifacts → minecraft-workbench-vsix**，解壓後安裝其中的 VSIX。
 
 安裝 VSIX 不需要額外安裝 Node.js，擴充套件使用 VS Code 自帶的執行階段。從原始碼建置、打包需要 **Node.js 22+**，這是打包工具鏈的要求：
 
 ```sh
-git clone https://github.com/lopleec/VSCode-minecraft-workbench.git
-cd VSCode-minecraft-workbench
+git clone https://github.com/zitzhen/BlcokIDE-minecraft-workbench.git
+cd BlcokIDE-minecraft-workbench
 npm ci
 npm run package
 ```
 
 生成的 `.vsix` 按上面的步驟安裝。
 
-Publisher 為 `Lopleec`，擴充套件 ID 為 `Lopleec.minecraft-workbench`。從舊的 `minecraft-workbench.minecraft-workbench` 開發包升級時，請先卸載舊包。擴充套件會偵測並重複使用原有預設儲存；Microsoft 帳戶需要重新登入，因為 SecretStorage 按擴充套件 ID 隔離。
+Publisher 為 `zitstudio`，擴充套件 ID 為 `zitstudio.minecraft-workbench`。從舊的 `minecraft-workbench.minecraft-workbench` 開發包升級時，請先卸載舊包。擴充套件會偵測並重複使用原有預設儲存；Microsoft 帳戶需要重新登入，因為 SecretStorage 按擴充套件 ID 隔離。
 SSH、WSL、容器中的檔案和處理程序位於擴充套件宿主機器；在遠端機器執行遊戲需要圖形環境。
 
 ### 擴充套件更新
@@ -47,7 +59,7 @@ GitHub / 手動 VSIX 安裝可使用**更多 → 檢查擴充套件更新**。�
 
 協議頁預設跟隨擴充套件語言；手動選擇只改變協議頁，不修改擴充套件、側邊欄或 VS Code 的語言設定。擴充套件整體預設跟隨 VS Code。
 
-![首次使用協議確認界面](https://github.com/lopleec/VSCode-minecraft-workbench/raw/main/docs/images/agreements-zh.png)
+![首次使用協議確認界面](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/raw/main/docs/images/agreements-zh.png)
 
 僅將提示版本、確認時間和兩項選擇儲存在本機 VS Code 設定中。擴充套件提示更新後需重新確認；此版本號碼不代表 Mojang EULA 版本。之後可透過側邊欄或命令面板的 **協議與關於** 再次查看。此確認不為 MIT 增加限制，也不授予 Minecraft 遊戲授權。
 
@@ -108,7 +120,7 @@ Modrinth / CurseForge 整合包保留可管理檔案的下載或本機來源記�
 
 記憶體在**建立後的實例設定**或全域設定中調整。預設最小、最大記憶體為 `0`（自動）：最大值取**系統記憶體的 25%**，向下取整到 128 MB，上限 8 GiB；最小值隨之調整，通常為 256–1024 MB。可修改全域百分比，或取消 **使用全域記憶體設定**，為實例單獨填寫。手動值優先。
 
-![淺色主題下的中文實例設定](https://github.com/lopleec/VSCode-minecraft-workbench/raw/main/docs/images/settings-zh-light.png)
+![淺色主題下的中文實例設定](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/raw/main/docs/images/settings-zh-light.png)
 
 透過側邊欄 **語言** 或命令面板 **切換語言** 即時切換；也可在擴充套件設定中選擇語言。語言可獨立於 VS Code 設定。
 
@@ -126,7 +138,7 @@ Modrinth / CurseForge 整合包保留可管理檔案的下載或本機來源記�
 
 在模式選擇器中選擇 **架設伺服器**，然後開啟 **伺服器 → 新增伺服器**。選擇伺服器類型、Minecraft / 軟體版本和建置版本。**建立並啟動** 會下載伺服器、偵測或下載所需 JDK，然後啟動；也選用擇僅安裝或僅建立。首次啟動遊戲伺服器時需要確認 Minecraft EULA。
 
-![伺服器安裝界面](https://github.com/lopleec/VSCode-minecraft-workbench/raw/main/docs/images/server-create-dark.png)
+![伺服器安裝界面](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/raw/main/docs/images/server-create-dark.png)
 
 支援下載 **Vanilla、Paper、Purpur、Folia、Fabric、Quilt、Forge、NeoForge、Velocity**。**Spigot、Bukkit、自定義 JAR** 使用本機提供的可執行伺服器 JAR。版本以各項目發行清單為準，並非每個歷史 Minecraft 版本都提供獨立伺服器；實驗建置需明確選擇。
 
@@ -134,7 +146,7 @@ Modrinth / CurseForge 整合包保留可管理檔案的下載或本機來源記�
 
 **控制臺與設定** 包含輸出、指令、正常停止和重啟、Java 與記憶體、伺服器屬性、版本更換、修復和存檔備份。編輯內容或還原存檔前需要停服。正常停服會發送儲存與關閉指令；強制停止需確認。從清單移除伺服器時會保留檔案。
 
-![Paper 控制臺與伺服器管理](https://github.com/lopleec/VSCode-minecraft-workbench/raw/main/docs/images/server-console-dark.png)
+![Paper 控制臺與伺服器管理](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/raw/main/docs/images/server-console-dark.png)
 
 側邊欄 **內容**、**發現** 與 **已安裝** 使用當前伺服器的相容條件。Paper / Purpur 可安裝相容的 Bukkit、Spigot、Paper 擴充套件；Folia 僅接受明確聲明支援 Folia 的版本；Spigot / Bukkit 使用對應擴充套件平臺；Velocity 篩選其對應擴充套件。Fabric、Quilt、Forge、NeoForge 使用伺服器模組。版本、簡介、圖示、前置預覽、更新、啟用、停用和刪除與用戶端使用同一套頁面；拒絕僅用戶端項目，也可匯入本機 JAR。自定義 JAR 不會自動推斷擴充套件或模組平臺。
 
@@ -231,15 +243,15 @@ npm run package
 
 歡迎提交問題、功能建議、翻譯改進和 Pull Request。
 
-- **問題反饋：** 請先搜尋[已有 Issue](https://github.com/lopleec/VSCode-minecraft-workbench/issues)，再[建立 Issue](https://github.com/lopleec/VSCode-minecraft-workbench/issues/new)。提供復現步驟、預期與實際表現、擴充套件及 VS Code 版本、系統與架構。遊戲相關問題請附上 Minecraft、Loader、Java 版本、相關模組和簡短日誌。
-- **功能建議：** 在 [Issue](https://github.com/lopleec/VSCode-minecraft-workbench/issues/new) 中說明使用場景和希望改善的操作流程。界面建議可附截圖或小示例。
-- **提交 PR：** Fork 儲存庫並建立分支，每個 PR 聚焦一項改動，說明問題、修改內容和驗證方式。較大改動建議先透過 Issue 討論。遵循現有程式碼風格，修改界面文案或文件時同步更新中英文，界面改動附上截圖。提交 [Pull Request](https://github.com/lopleec/VSCode-minecraft-workbench/pulls) 前執行上文列出的相關檢查。
+- **問題反饋：** 請先搜尋[已有 Issue](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/issues)，再[建立 Issue](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/issues/new)。提供復現步驟、預期與實際表現、擴充套件及 VS Code 版本、系統與架構。遊戲相關問題請附上 Minecraft、Loader、Java 版本、相關模組和簡短日誌。
+- **功能建議：** 在 [Issue](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/issues/new) 中說明使用場景和希望改善的操作流程。界面建議可附截圖或小示例。
+- **提交 PR：** Fork 儲存庫並建立分支，每個 PR 聚焦一項改動，說明問題、修改內容和驗證方式。較大改動建議先透過 Issue 討論。遵循現有程式碼風格，修改界面文案或文件時同步更新中英文，界面改動附上截圖。提交 [Pull Request](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/pulls) 前執行上文列出的相關檢查。
 
 分享日誌和截圖前，請移除權杖、Proxy 驗證資訊、帳戶資訊和個人路徑。原始碼貢獻中不要包含下載的遊戲檔案、存檔、本機實例資料或生成的 VSIX。貢獻採用項目的 [MIT License](LICENSE)，第三方內容保留各自授權。
 
 ### 授權與致謝
 
-[MIT License](LICENSE)，Copyright © 2026 Lopleec。相依性授權見 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 和 [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt)。
+[MIT License](LICENSE)，Copyright © 2026 Lopleec 與 ZIT Studio。相依性授權見 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 和 [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt)。
 
 0.5.3 採納並調整了以下 PR 的部分程式碼，原 PR 未直接合併。感謝貢獻者：
 
@@ -250,13 +262,13 @@ npm run package
 
 ### 界面示例
 
-![VS Code 中的 Modrinth 內容瀏覽](https://github.com/lopleec/VSCode-minecraft-workbench/raw/main/docs/images/discover-dark.png)
+![VS Code 中的 Modrinth 內容瀏覽](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/raw/main/docs/images/discover-dark.png)
 
-![包含愚人節版本的實例安裝頁面](https://github.com/lopleec/VSCode-minecraft-workbench/raw/main/docs/images/install-dark.png)
+![包含愚人節版本的實例安裝頁面](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/raw/main/docs/images/install-dark.png)
 
-![版本選擇與相依性安裝預覽](https://github.com/lopleec/VSCode-minecraft-workbench/raw/main/docs/images/dependencies-dark.png)
+![版本選擇與相依性安裝預覽](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/raw/main/docs/images/dependencies-dark.png)
 
-![官方 Fabric 範本專案建立](https://github.com/lopleec/VSCode-minecraft-workbench/raw/main/docs/images/projects-dark.png)
+![官方 Fabric 範本專案建立](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/raw/main/docs/images/projects-dark.png)
 ## 現有實例與儲存
 
 實例卡片和設定頁的 **開啟實例目錄** 可直接開啟遊戲檔案。**實例設定 → 移動實例** 搬遷整個實例，包含世界、模組和設定，支援跨磁盤移動；實例外部的共享執行階段程式庫保持原位。原地管理的實例需先複製再移動。**存檔備份 → 開啟世界存檔目錄** 可直接開啟 `saves`。

@@ -56,7 +56,7 @@ export class WorkbenchMcp implements vscode.Disposable {
     const register = host.lm?.registerMcpServerDefinitionProvider;
     const Definition = host.McpHttpServerDefinition;
     if (typeof register !== 'function' || typeof Definition !== 'function') return;
-    this.provider = register.call(host.lm, 'com.lopleec.minecraftWorkbench', {
+    this.provider = register.call(host.lm, 'com.zitstudio.minecraftWorkbench', {
       onDidChangeMcpServerDefinitions: this.changed.event,
       provideMcpServerDefinitions: async () => {
         if (!this.enabled) return [];
@@ -161,7 +161,7 @@ export class WorkbenchMcp implements vscode.Disposable {
       import('@modelcontextprotocol/sdk/types.js'),
     ]);
     const server = new Server(
-      { name: 'com.lopleec.minecraft-workbench', version: extensionVersion },
+      { name: 'com.zitstudio.minecraft-workbench', version: extensionVersion },
       {
         capabilities: { tools: {} },
         instructions:

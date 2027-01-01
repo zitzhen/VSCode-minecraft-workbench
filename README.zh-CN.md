@@ -13,24 +13,24 @@
 - 构建脚本改为 `.esbuild.mts`，用于 [BlockIDE](https://github.com/zitzhen/BlockIDE) 内置扩展构建。
 - 许可与依赖声明在上游 Lopleec 版权基础上补充 ZIT Studio。
 
-其余功能与上游一致；独立 VSIX 由上游项目发布。
+其余功能与上游一致。
 
 ### 安装与开始使用
 
 需要桌面版 **VS Code 1.96+**，仅支持 **Minecraft Java 版**。游戏所需 Java 可在插件中检测、手动添加或下载；开发模组需要 JDK。首次下载需要网络，完整安装后可使用离线账户启动，无需重新获取版本清单。
 
-1. 打开 [最新 Release](https://github.com/lopleec/VSCode-minecraft-workbench/releases/latest)。
+1. 打开 [最新 Release](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/releases/latest)。
 2. 在 **Assets** 中下载 `minecraft-workbench-<版本号>.vsix`。
 3. 在 VS Code 中执行 **扩展：从 VSIX 安装…**，选择下载的文件。
 4. 按提示重新加载 VS Code，然后打开活动栏中的 **Minecraft**。
 
-下载和启动进程需要受信任的工作区。开发构建可从成功的 [CI 运行](https://github.com/lopleec/VSCode-minecraft-workbench/actions/workflows/ci.yml) 中下载 **Artifacts → minecraft-workbench-vsix**，解压后安装其中的 VSIX。
+下载和启动进程需要受信任的工作区。开发构建可从成功的 [CI 运行](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/actions/workflows/ci.yml) 中下载 **Artifacts → minecraft-workbench-vsix**，解压后安装其中的 VSIX。
 
 安装 VSIX 不需要额外安装 Node.js，扩展使用 VS Code 自带的运行时。从源码构建、打包需要 **Node.js 22+**，这是打包工具链的要求：
 
 ```sh
-git clone https://github.com/zitzhen/VSCode-minecraft-workbench.git
-cd VSCode-minecraft-workbench
+git clone https://github.com/zitzhen/BlcokIDE-minecraft-workbench.git
+cd BlcokIDE-minecraft-workbench
 npm ci
 npm run package
 ```
@@ -238,9 +238,9 @@ npm run package
 
 欢迎提交问题、功能建议、翻译改进和 Pull Request。
 
-- **问题反馈：** 请先搜索[已有 Issue](https://github.com/lopleec/VSCode-minecraft-workbench/issues)，再[创建 Issue](https://github.com/lopleec/VSCode-minecraft-workbench/issues/new)。提供复现步骤、预期与实际表现、插件及 VS Code 版本、系统与架构。游戏相关问题请附上 Minecraft、Loader、Java 版本、相关模组和简短日志。
-- **功能建议：** 在 [Issue](https://github.com/lopleec/VSCode-minecraft-workbench/issues/new) 中说明使用场景和希望改善的操作流程。界面建议可附截图或小示例。
-- **提交 PR：** Fork 仓库并创建分支，每个 PR 聚焦一项改动，说明问题、修改内容和验证方式。较大改动建议先通过 Issue 讨论。遵循现有代码风格，修改界面文案或文档时同步更新中英文，界面改动附上截图。提交 [Pull Request](https://github.com/lopleec/VSCode-minecraft-workbench/pulls) 前运行上文列出的相关检查。
+- **问题反馈：** 请先搜索[已有 Issue](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/issues)，再[创建 Issue](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/issues/new)。提供复现步骤、预期与实际表现、插件及 VS Code 版本、系统与架构。游戏相关问题请附上 Minecraft、Loader、Java 版本、相关模组和简短日志。
+- **功能建议：** 在 [Issue](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/issues/new) 中说明使用场景和希望改善的操作流程。界面建议可附截图或小示例。
+- **提交 PR：** Fork 仓库并创建分支，每个 PR 聚焦一项改动，说明问题、修改内容和验证方式。较大改动建议先通过 Issue 讨论。遵循现有代码风格，修改界面文案或文档时同步更新中英文，界面改动附上截图。提交 [Pull Request](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/pulls) 前运行上文列出的相关检查。
 
 分享日志和截图前，请移除令牌、代理凭据、账户信息和个人路径。源码贡献中不要包含下载的游戏文件、存档、本地实例数据或生成的 VSIX。贡献采用项目的 [MIT License](LICENSE)，第三方内容保留各自许可。
 

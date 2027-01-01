@@ -2,7 +2,7 @@
 
 A Minecraft Java Edition launcher, mod development workspace and server manager for VS Code.
 
-[Releases](https://github.com/lopleec/VSCode-minecraft-workbench/releases/latest) · [简体中文](#简体中文) · [中文使用说明](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [MIT License](LICENSE)
+[Releases](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/releases/latest) · [简体中文](#简体中文) · [中文使用说明](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [MIT License](LICENSE)
 
 > **Fork notice:** This repository is maintained by ZIT Studio for [BlockIDE](https://github.com/zitzhen/BlockIDE) and is derived from [Lopleec/VSCode-minecraft-workbench](https://github.com/lopleec/VSCode-minecraft-workbench). Launcher features come from upstream; see [changes in this fork](#changes-in-this-fork).
 
@@ -20,7 +20,7 @@ This fork keeps the upstream feature set and adds BlockIDE integration:
 - **BlockIDE build integration.** The build script is [.esbuild.mts](.esbuild.mts). It resolves inputs and outputs from the script directory and produces the extension-host bundle (`dist/extension.js`) and the webview bundle (`dist/workbench.js`) for use as a built-in extension of [BlockIDE](https://github.com/zitzhen/BlockIDE).
 - **Notices.** [LICENSE](LICENSE) and the bundled dependency notices include ZIT Studio copyright alongside the upstream Lopleec notice.
 
-Launcher, server, project and MCP features are otherwise unchanged and tracked from upstream. Standalone VSIX releases are published by the upstream project.
+Launcher, server, project and MCP features are otherwise unchanged and tracked from upstream.
 
 ## Requirements and installation
 
@@ -29,18 +29,18 @@ Launcher, server, project and MCP features are otherwise unchanged and tracked f
 - Internet access for initial downloads. A fully installed instance can launch with an offline account without refreshing the version manifest.
 - In SSH, WSL or container workspaces, files and processes live on the **extension host machine**. Launching a game there requires a graphical session.
 
-1. Open the [latest release](https://github.com/lopleec/VSCode-minecraft-workbench/releases/latest).
+1. Open the [latest release](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/releases/latest).
 2. Under **Assets**, download `minecraft-workbench-<version>.vsix`.
 3. In VS Code, run **Extensions: Install from VSIX…** and select the downloaded file.
 4. Reload VS Code if prompted, then open **Minecraft** in the activity bar.
 
-Use a trusted workspace to enable operations that download files or run processes. Development builds are available from successful [CI runs](https://github.com/lopleec/VSCode-minecraft-workbench/actions/workflows/ci.yml) under **Artifacts → minecraft-workbench-vsix**; unzip the artifact before installing its VSIX.
+Use a trusted workspace to enable operations that download files or run processes. Development builds are available from successful [CI runs](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/actions/workflows/ci.yml) under **Artifacts → minecraft-workbench-vsix**; unzip the artifact before installing its VSIX.
 
 Installing the VSIX does not require a separate Node.js installation; the extension uses VS Code's bundled runtime. Building and packaging from source requires Node.js **22 or later** because the packaging tools depend on it:
 
 ```sh
-git clone https://github.com/zitzhen/VSCode-minecraft-workbench.git
-cd VSCode-minecraft-workbench
+git clone https://github.com/zitzhen/BlcokIDE-minecraft-workbench.git
+cd BlcokIDE-minecraft-workbench
 npm ci
 npm run package
 ```
@@ -278,9 +278,9 @@ Screenshots show the running extension in VS Code with sample instances and live
 
 Bug reports, feature requests, translations and pull requests are welcome.
 
-- **Bugs:** search [existing issues](https://github.com/lopleec/VSCode-minecraft-workbench/issues) first, then [open an issue](https://github.com/lopleec/VSCode-minecraft-workbench/issues/new). Include reproduction steps, expected and actual behavior, extension and VS Code versions, operating system and architecture. For game issues, include the Minecraft, loader and Java versions, relevant mods and a short log excerpt.
-- **Feature requests:** describe the use case and the workflow you would like to improve in an [issue](https://github.com/lopleec/VSCode-minecraft-workbench/issues/new). Screenshots or small examples help explain UI suggestions.
-- **Pull requests:** fork the repository, create a branch and keep the change focused. Explain the problem, the change and how it was checked. Discuss substantial changes in an issue first. Follow the existing code style, update all supported languages when changing UI text or documentation, and include screenshots for UI changes. Run the relevant checks listed above before opening a [pull request](https://github.com/lopleec/VSCode-minecraft-workbench/pulls).
+- **Bugs:** search [existing issues](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/issues) first, then [open an issue](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/issues/new). Include reproduction steps, expected and actual behavior, extension and VS Code versions, operating system and architecture. For game issues, include the Minecraft, loader and Java versions, relevant mods and a short log excerpt.
+- **Feature requests:** describe the use case and the workflow you would like to improve in an [issue](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/issues/new). Screenshots or small examples help explain UI suggestions.
+- **Pull requests:** fork the repository, create a branch and keep the change focused. Explain the problem, the change and how it was checked. Discuss substantial changes in an issue first. Follow the existing code style, update all supported languages when changing UI text or documentation, and include screenshots for UI changes. Run the relevant checks listed above before opening a [pull request](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/pulls).
 
 Remove tokens, proxy credentials, account details and personal paths from shared logs and screenshots. Keep downloaded game files, worlds, local instance data and generated VSIX files out of source contributions. Contributions are licensed under the project's [MIT License](LICENSE); third-party content retains its own license.
 
@@ -313,31 +313,31 @@ Built with the [VS Code API](https://code.visualstudio.com/api), [XMCL](https://
 - **BlockIDE 构建集成。** 构建脚本为 [.esbuild.mts](.esbuild.mts)，基于脚本所在目录解析入口和输出，分别生成扩展宿主产物 `dist/extension.js` 与 Webview 产物 `dist/workbench.js`，供 [BlockIDE](https://github.com/zitzhen/BlockIDE) 作为内置扩展使用。
 - **许可声明。** [LICENSE](LICENSE) 及内置依赖声明在上游 Lopleec 版权基础上补充 ZIT Studio。
 
-其余启动器、服务端、模组项目与 MCP 功能与上游一致并随上游更新。独立 VSIX 由上游项目发布。
+其余启动器、服务端、模组项目与 MCP 功能与上游一致并随上游更新。
 
 ### 安装与开始使用
 
 需要桌面版 **VS Code 1.96+**，仅支持 **Minecraft Java 版**。游戏所需 Java 可在插件中检测、手动添加或下载；开发模组需要 JDK。首次下载需要网络，完整安装后可使用离线账户启动，无需重新获取版本清单。
 
-1. 打开 [最新 Release](https://github.com/lopleec/VSCode-minecraft-workbench/releases/latest)。
+1. 打开 [最新 Release](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/releases/latest)。
 2. 在 **Assets** 中下载 `minecraft-workbench-<版本号>.vsix`。
 3. 在 VS Code 中执行 **扩展：从 VSIX 安装…**，选择下载的文件。
 4. 按提示重新加载 VS Code，然后打开活动栏中的 **Minecraft**。
 
-下载和启动进程需要受信任的工作区。开发构建可从成功的 [CI 运行](https://github.com/lopleec/VSCode-minecraft-workbench/actions/workflows/ci.yml) 中下载 **Artifacts → minecraft-workbench-vsix**，解压后安装其中的 VSIX。
+下载和启动进程需要受信任的工作区。开发构建可从成功的 [CI 运行](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/actions/workflows/ci.yml) 中下载 **Artifacts → minecraft-workbench-vsix**，解压后安装其中的 VSIX。
 
 安装 VSIX 不需要额外安装 Node.js，扩展使用 VS Code 自带的运行时。从源码构建、打包需要 **Node.js 22+**，这是打包工具链的要求：
 
 ```sh
-git clone https://github.com/zitzhen/VSCode-minecraft-workbench.git
-cd VSCode-minecraft-workbench
+git clone https://github.com/zitzhen/BlcokIDE-minecraft-workbench.git
+cd BlcokIDE-minecraft-workbench
 npm ci
 npm run package
 ```
 
 生成的 `.vsix` 按上面的步骤安装。
 
-Publisher 为 `Lopleec`，扩展 ID 为 `Lopleec.minecraft-workbench`。从旧的 `minecraft-workbench.minecraft-workbench` 开发包升级时，请先卸载旧包。扩展会检测并复用原有默认存储；Microsoft 账户需要重新登录，因为 SecretStorage 按扩展 ID 隔离。
+Publisher 为 `zitstudio`，扩展 ID 为 `zitstudio.minecraft-workbench`。从旧的 `minecraft-workbench.minecraft-workbench` 开发包升级时，请先卸载旧包。扩展会检测并复用原有默认存储；Microsoft 账户需要重新登录，因为 SecretStorage 按扩展 ID 隔离。
 SSH、WSL、容器中的文件和进程位于扩展宿主机器；在远程机器运行游戏需要图形环境。
 
 ### 插件更新
@@ -538,9 +538,9 @@ npm run package
 
 欢迎提交问题、功能建议、翻译改进和 Pull Request。
 
-- **问题反馈：** 请先搜索[已有 Issue](https://github.com/lopleec/VSCode-minecraft-workbench/issues)，再[创建 Issue](https://github.com/lopleec/VSCode-minecraft-workbench/issues/new)。提供复现步骤、预期与实际表现、插件及 VS Code 版本、系统与架构。游戏相关问题请附上 Minecraft、Loader、Java 版本、相关模组和简短日志。
-- **功能建议：** 在 [Issue](https://github.com/lopleec/VSCode-minecraft-workbench/issues/new) 中说明使用场景和希望改善的操作流程。界面建议可附截图或小示例。
-- **提交 PR：** Fork 仓库并创建分支，每个 PR 聚焦一项改动，说明问题、修改内容和验证方式。较大改动建议先通过 Issue 讨论。遵循现有代码风格，修改界面文案或文档时同步更新中英文，界面改动附上截图。提交 [Pull Request](https://github.com/lopleec/VSCode-minecraft-workbench/pulls) 前运行上文列出的相关检查。
+- **问题反馈：** 请先搜索[已有 Issue](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/issues)，再[创建 Issue](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/issues/new)。提供复现步骤、预期与实际表现、插件及 VS Code 版本、系统与架构。游戏相关问题请附上 Minecraft、Loader、Java 版本、相关模组和简短日志。
+- **功能建议：** 在 [Issue](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/issues/new) 中说明使用场景和希望改善的操作流程。界面建议可附截图或小示例。
+- **提交 PR：** Fork 仓库并创建分支，每个 PR 聚焦一项改动，说明问题、修改内容和验证方式。较大改动建议先通过 Issue 讨论。遵循现有代码风格，修改界面文案或文档时同步更新中英文，界面改动附上截图。提交 [Pull Request](https://github.com/zitzhen/BlcokIDE-minecraft-workbench/pulls) 前运行上文列出的相关检查。
 
 分享日志和截图前，请移除令牌、代理凭据、账户信息和个人路径。源码贡献中不要包含下载的游戏文件、存档、本地实例数据或生成的 VSIX。贡献采用项目的 [MIT License](LICENSE)，第三方内容保留各自许可。
 
