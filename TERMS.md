@@ -2,7 +2,7 @@
 
 ## English
 
-Notice version: 2026-11-01.1
+Notice version: 2027-01-01.1
 
 Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
 
@@ -48,7 +48,7 @@ Minecraft use is governed by the official EULA linked below. The links provide t
 
 ## 简体中文
 
-提示版本: 2026-11-01.1
+提示版本: 2027-01-01.1
 
 本软件并非 Minecraft 官方产品，未经 Mojang 或 Microsoft 批准，与其无关联。
 
@@ -94,7 +94,7 @@ Minecraft 的使用以链接中的官方 EULA 全文为准，本文不替代官�
 
 ## 繁體中文
 
-提示版本: 2026-11-01.1
+提示版本: 2027-01-01.1
 
 本軟體並非 Minecraft 官方產品，未經 Mojang 或 Microsoft 批準，與其無關聯。
 
